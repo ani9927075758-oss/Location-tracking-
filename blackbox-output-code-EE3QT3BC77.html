@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Location Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Location Tracking Demo</h1>
+        <p>This site tracks your location only with your permission. Click "Track Location" to start.</p>
+        <button id="trackBtn">Track Location</button>
+        <div id="locationDisplay" style="display: none;">
+            <h2>Your Location:</h2>
+            <p id="coords"></p>
+            <div id="map" style="height: 300px;"></div>
+        </div>
+        <p id="errorMsg"></p>
+    </div>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="script.js"></script>
+</body>
+</html>
